@@ -12,6 +12,7 @@ import { initArchive } from './archive';
 import { initRandomPosts } from './random-posts';
 import { initAdSense } from './adsense';
 import { initGiscus } from './giscus';
+import { initViews } from './views';
 
 type SwupLike = {
   hooks: { before: (hook: string, handler: () => void) => void; on: (hook: string, handler: () => void) => void };
@@ -26,6 +27,7 @@ function initPage(): void {
   initArchive();
   initAdSense();
   initGiscus();
+  initViews();
 }
 
 initPage();

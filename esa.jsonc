@@ -1,9 +1,13 @@
 {
   "name": "itgrocery-blog",
+  "entry": "./functions/index.js",
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "assets": {
     "directory": "./dist",
     "notFoundStrategy": "404Page"
-  }
+  },
+  "edgeFunctionFirst": [
+    "/api/*"
+  ]
 }

@@ -3,6 +3,7 @@
  * Site footer: copyright, post license and theme credit, all set in FOOTER (config/site.ts).
  */
 import { FOOTER } from '../../config/site';
+import { UI } from '../../config/ui';
 
 const year = new Date().getFullYear();
 const years = FOOTER.startYear && FOOTER.startYear < year ? `${FOOTER.startYear}–${year}` : `${year}`;
@@ -23,6 +24,14 @@ const linkClass = 'underline hover:text-fg';
         </>
       )
     }
+    <span class="hidden" data-views-wrap="site-pv">
+      {' · '}
+      {UI.footer.sitePv} <span data-site-pv class="tabular-nums"></span>
+    </span>
+    <span class="hidden" data-views-wrap="site-uv">
+      {' · '}
+      {UI.footer.siteUv} <span data-site-uv class="tabular-nums"></span>
+    </span>
   </span>
   {
     FOOTER.license && (

@@ -84,6 +84,8 @@ export const UI = {
     coverAlt: (title: string) => `${title} 封面`,
     updated: (date: string) => `（更新于 ${date}）`,
     readingTime: (n: number) => `约 ${n} 分钟阅读`,
+    viewsPrefix: '阅读 ',
+    viewsSuffix: ' 次',
     chapters: (n: number) => `${n} 个章节`,
     toc: '目录',
     tocNav: '文章目录',
@@ -131,6 +133,10 @@ export const UI = {
     license: '文章采用',
     feed: '欢迎通过',
     feedLink: 'RSS 订阅',
+  },
+  footer: {
+    sitePv: '总访问量',
+    siteUv: '总访客数',
   },
   search: {
     open: '搜索文章',
