@@ -10,8 +10,8 @@
   --rail-left-width: 280px;
   --rail-right-width: 320px;
   --toc-width: var(--rail-right-width); /* same as the list rail so the header does not shift between page types */
-  --content-measure: 100%;
-  --content-wide: 100%;
+  --content-measure: 1200px;
+  --content-wide: 1200px;
   --control-height: 34px; /* header search pill, desktop category list rows */
   --chip-height: 36px;
   --tag-height: 28px;
@@ -23,6 +23,6 @@
   :root {
     --rail-left-width: 300px;
     --rail-right-width: 360px;
-    --content-measure: 100%;
+    --content-measure: 1200px;
   }
 }
