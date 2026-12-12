@@ -120,7 +120,7 @@ const jsonLd = article && {
 {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
 
 {
-  ADSENSE.enabled && (
+  import.meta.env.PROD && ADSENSE.enabled && (
     <script
       is:inline
       async

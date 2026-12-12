@@ -7,7 +7,7 @@ interface Props {
 }
 
 const { slotId, placement } = Astro.props;
-const visible = ADSENSE.enabled && Boolean(ADSENSE.client) && Boolean(slotId);
+const visible = import.meta.env.PROD && ADSENSE.enabled && Boolean(ADSENSE.client) && Boolean(slotId);
 ---
 
 {

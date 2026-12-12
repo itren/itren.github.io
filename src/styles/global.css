@@ -158,3 +158,12 @@ h3[id],
 h4[id] {
   scroll-margin-top: 2.5rem;
 }
+
+/* Collapse Google AdSense containers when no ad is filled */
+.ad-unit:has(ins.adsbygoogle[data-ad-status='unfilled']) {
+  display: none;
+}
+
+ins.adsbygoogle[data-ad-status='unfilled'] {
+  display: none !important;
+}
