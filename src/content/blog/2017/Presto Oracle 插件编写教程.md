@@ -1,5 +1,6 @@
 ---
 title: 'Presto Oracle 插件编写教程'
+slug: 'presto-oracle-connector-plugin'
 description: 'Presto 是一个分布式的 SQL 查询引擎，非常适合用于 OLAP 场景。官方也许因为版权原因没有提供 oracle 的插件，oracle 在实际场景中还是使用的非常多的，有必要介绍些插件开发的流程。如果读者只是部署，不做开发，可以 clone 我托管在 GitHub...'
 pubDate: '2017-05-03T23:29:53+08:00'
 updatedDate: '2020-01-04T13:08:41+08:00'

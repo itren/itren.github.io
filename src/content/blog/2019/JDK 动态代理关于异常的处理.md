@@ -1,5 +1,6 @@
 ---
 title: 'JDK 动态代理关于异常的处理'
+slug: 'jdk-dynamic-proxy-exception-handling'
 description: '最近在做接口重试的需求，技术选型是 guava-retrying，这个重试框架自定义程度高，可以自己定义重试的触发条件。业务上重试的都是 Dubbo 的接口，但这些接口会抛出哪些异常是不清楚的。异常的种类主要有 Error、RunTimeException、Exceptio...'
 pubDate: '2019-12-14T00:00:00+08:00'
 category: 'Java 与微服务'

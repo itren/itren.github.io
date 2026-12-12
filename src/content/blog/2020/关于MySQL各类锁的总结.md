@@ -1,5 +1,6 @@
 ---
 title: '关于MySQL各类锁的总结'
+slug: 'mysql-locks-summary'
 description: '想要用好 MySQL，索引与锁是一个绕不开的话题。最近一直在维护以前的业务系统，线上频繁报出数据库死锁的异常警告，为了排查以及规避死锁的问题，因此对 MySQL 的锁（Innodb引擎）做了一个比较深入学习，顺便加深自己对 MySQL 的理解程度。个人感觉 MySQL 中的...'
 pubDate: '2020-12-19T21:08:46+08:00'
 category: '大数据与存储'

@@ -1,5 +1,6 @@
 ---
 title: 'MyBatis 中参数名称设置规则源码分析'
+slug: 'mybatis-param-name-source-analysis'
 description: 'MyBatis 是我们经常使用的 ORM 框架，在使用的过程中我最容易出现的问题就是参数没有传递正确，然后抛出异常说我们在 Mapper 文件中使用的一些参数没有找到。一开始遇到这种错误还挺懵的，后来遇到多了也能很容易的找出原因，特别是在表字段经常发生错误的情况下特别容易出...'
 pubDate: '2018-09-29T23:29:53+08:00'
 updatedDate: '2020-01-04T14:05:33+08:00'

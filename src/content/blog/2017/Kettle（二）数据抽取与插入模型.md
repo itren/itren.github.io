@@ -1,5 +1,6 @@
 ---
 title: 'Kettle（二）数据抽取与插入模型'
+slug: 'kettle-2-extract-insert-model'
 description: '在 Kettle 中主要有两个概念，一个是 Transformation，还有一个是 Job。'
 pubDate: '2017-04-02T23:29:53+08:00'
 updatedDate: '2020-01-04T12:16:12+08:00'

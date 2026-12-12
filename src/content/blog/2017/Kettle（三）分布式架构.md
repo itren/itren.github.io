@@ -1,5 +1,6 @@
 ---
 title: 'Kettle（三）分布式架构'
+slug: 'kettle-3-distributed-architecture'
 description: '在 Kettle 中集群是由节点组成的，这些节点可以在不同的服务器上，也可以在同一台服务器上。'
 pubDate: '2017-04-03T23:29:53+08:00'
 updatedDate: '2020-01-04T12:39:16+08:00'

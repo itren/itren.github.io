@@ -1,5 +1,6 @@
 ---
 title: 'Presto 简介'
+slug: 'presto-introduction'
 description: 'Presto 是一个查询引擎，主要是解决 Hive 查询过慢的问题，实践证明 Presto 确实是一个很快的查询引擎。在国内主要的使用者有美团和京东，其中美团发表过关于 Presto 的技术分享，而京东出版过关于 Presto 的书籍。当然在国内使用 Presto 的还是少...'
 pubDate: '2017-01-01T23:29:53+08:00'
 updatedDate: '2020-01-01T21:24:35+08:00'

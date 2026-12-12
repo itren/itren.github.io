@@ -1,5 +1,6 @@
 ---
 title: '利用 Caddy 伪装 SSR 的流量'
+slug: 'caddy-disguise-ssr-traffic'
 description: '作为一名面向 Google 编程的程序员，如何在墙内使用代理变成了一个问题。记得最初开发 Android 应用的时候，需要从网上下载 SDK 来进行开发，一开始 SS 并不流行，只能使用第三方服务商的提供的代理服务。后面开始接触搬瓦工这类 VPS 提供商，购买 VPS 并按...'
 pubDate: '2019-12-15T00:00:00+08:00'
 category: '网络与生活'

@@ -1,5 +1,6 @@
 ---
 title: 'Kettle（一）之使用简介'
+slug: 'kettle-1-introduction'
 description: '最近一直在研究 Kettle 的实现原理，经过大约一个月的时间对 Kettle 有了一个清晰的认识，在此记录自己的研究成果。我研究过程中使用的 Kettle 为6.1.0版本，本系列教程将会一常用操作和源码两个方面进行讲解。'
 pubDate: '2017-04-01T16:29:53+08:00'
 updatedDate: '2020-01-04T11:40:21+08:00'

@@ -1,5 +1,6 @@
 ---
 title: 'Markdown 中关于字间距的研究与总结'
+slug: 'markdown-cjk-spacing-notes'
 description: '一直以来都是用 Markdown 来书写技术文档，Markdown 这东西是老外发明的，对于中文并没有太多的说明。最开始接触 Markdown 时并没有关注太多的语法规则，现在看以前的 Markdown 文档，格式太混乱，经过这几年的接触和学习，这里总结一份自用的规范指南，...'
 pubDate: '2020-01-12T18:45:23+08:00'
 category: '建站与折腾'

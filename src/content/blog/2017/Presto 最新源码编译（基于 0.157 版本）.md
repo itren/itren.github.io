@@ -1,5 +1,6 @@
 ---
 title: 'Presto 最新源码编译（基于 0.157 版本）'
+slug: 'presto-0-157-source-compile'
 description: 'Presto 在国内主要是京东和美团在使用，其中 Presto 在中国的官网是由京东维护的。当然，京东为了满足自己的需求对原生的 Presto 进行了一些改在，所有京东版的 Presto。我这边文章介绍的是原生 Presto 的编译流程，也就是 Facebook 公司的 P...'
 pubDate: '2017-01-02T23:29:53+08:00'
 updatedDate: '2020-01-01T21:24:35+08:00'

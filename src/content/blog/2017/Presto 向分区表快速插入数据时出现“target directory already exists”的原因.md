@@ -1,5 +1,6 @@
 ---
 title: 'Presto 向分区表快速插入数据时出现“target directory already exists”的原因'
+slug: 'presto-partition-target-directory-exists'
 description: '因为项目使用Presto作为ETL使用，需要将关系库中的数据导入到Hive中。目前关系库中的数据每天导入一次，在Hive中以天为间隔创建新的分区。思路是正确的，但是在使用的过程中，发现将少量关系库中的数据通过Presto快速并多次导入到Hive中时会出现如下错误：'
 pubDate: '2017-05-01T23:29:53+08:00'
 updatedDate: '2020-01-04T13:02:59+08:00'

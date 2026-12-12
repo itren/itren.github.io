@@ -1,5 +1,6 @@
 ---
 title: 'MyBatis3.4.1+版本后无需指定参数名'
+slug: 'mybatis-3-4-1-no-param-annotation'
 description: '以前在使用 MyBatis 时如果是简单类型的参数必须使用“Param”注解指定参数名名称，否则会抛出异常。'
 pubDate: '2018-09-19T23:29:53+08:00'
 updatedDate: '2020-01-04T13:46:44+08:00'

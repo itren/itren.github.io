@@ -1,5 +1,6 @@
 ---
 title: 'Dubbo 中过滤器（filter）加载流程解析以及建议'
+slug: 'dubbo-filter-loading-process'
 description: 'Dubbo 在远程调用的过程中会涉及到服务提供方（Provider）与 服务消费方（Consumer），如果我们希望在这两边调用的过程中添加一些额外的逻辑可以使用 Dubbo 提供给我们的过滤器来实现。'
 pubDate: '2019-05-29T23:29:53+08:00'
 category: 'Java 与微服务'

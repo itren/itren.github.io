@@ -1,5 +1,6 @@
 ---
 title: 'Maven上传本地 Jar 包到远程仓库'
+slug: 'maven-deploy-local-jar'
 description: '如果是公司的项目我们一般会将一些公共的代码放在 Jar 包中让组内其它成员使用。'
 pubDate: '2018-11-07T23:29:53+08:00'
 updatedDate: '2020-01-04T14:29:33+08:00'

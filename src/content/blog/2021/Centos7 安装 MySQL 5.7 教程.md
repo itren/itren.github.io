@@ -1,5 +1,6 @@
 ---
 title: 'Centos7 安装 MySQL 5.7 教程'
+slug: 'centos7-install-mysql-5-7'
 description: 'MySQL 安装环境： Centos 7 MySQL 5.7'
 pubDate: '2021-01-04T22:17:50+08:00'
 category: '大数据与存储'

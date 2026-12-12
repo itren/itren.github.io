@@ -1,5 +1,6 @@
 ---
 title: 'Canal Admin 搭建 Canal 集群以及体验'
+slug: 'canal-admin-cluster-setup'
 description: 'Canal 是阿里巴巴开源的一套分布式数据库同步系统，目前主要支持 MySQL、RDS。Canal 的主要原理是伪装成 MySQL 的 Slave 节点，监听 MySQL 主库的 binlog 文件，根据 binglog 将数据库事件发送到 MQ 中，消费端可以订阅 MQ...'
 pubDate: '2020-01-10T18:03:03+08:00'
 category: '大数据与存储'

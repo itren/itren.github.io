@@ -1,5 +1,6 @@
 ---
 title: 'Java 使用 JSch 远程执行 Shell 命令'
+slug: 'java-jsch-remote-shell'
 description: '最近需要使用远程执行 Shell 命令，网上也有很多教程，但一般都是远程分发文件或者需要实现 UserInfo 接口，感觉都不够简介或者不满足我的需求。经过上网查询、翻阅官网终于发现可以实现我想要的功能了。 参考：http://wiki.jsch.org/index.php...'
 pubDate: '2017-05-01T23:29:53+08:00'
 updatedDate: '2020-01-04T13:06:06+08:00'

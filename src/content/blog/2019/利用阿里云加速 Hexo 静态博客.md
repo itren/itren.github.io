@@ -1,5 +1,6 @@
 ---
 title: '利用阿里云加速 Hexo 静态博客'
+slug: 'aliyun-accelerate-hexo-blog'
 description: '目前很多静态博客都是使用 GitHub Pages 来部署的，这个服务对于个人来说非常便捷，不用自己买主机，节省了一笔开销。但因为 GitHub Pages 的服务在国外，国内访问时延迟很高，如果碰上大事件，说不定就直接禁止访问了。如果希望自己站点的访问速度能快点，可以利用...'
 pubDate: '2019-12-17T00:00:00+08:00'
 updatedDate: '2019-12-22T15:26:00+08:00'

@@ -1,5 +1,6 @@
 ---
 title: 'macOS Big Sur 下根目录关联 Apollo 配置文件'
+slug: 'macos-big-sur-apollo-config-root'
 description: '从 macOS Catalina 开始收紧了系统目录的权限，不能像以前那样使用 root 账户在系统根目录创建子目录与文件，这种限制对于开发人员来说非常不友好。Catalina 这个版本还可以通过软连接达到目的，但是最新的 Big Sur 这种方式已经失效了，好在 Appl...'
 pubDate: '2020-12-06T22:27:38+08:00'
 category: '效率与工具'
