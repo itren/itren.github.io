@@ -71,11 +71,11 @@ export const ADSENSE = {
  * Fill in `repoId` and `categoryId` from https://giscus.app/zh-CN and set `enabled: true` to activate.
  */
 export const GISCUS = {
-  enabled: false,
+  enabled: true,
   repo: 'itren/itren.github.io',
-  repoId: '',
+  repoId: 'MDEwOlJlcG9zaXRvcnkyMjc5NzMzNzI=',
   category: 'Announcements',
-  categoryId: '',
+  categoryId: 'DIC_kwDODZaY_M4DNTT0',
   mapping: 'og:title',
   lang: 'zh-CN',
 } as const;
