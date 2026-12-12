@@ -16,7 +16,7 @@ interface PostMeta {
 
 /** Reads `category` and the single-line `tags` array from each post's frontmatter. */
 function readPosts(): PostMeta[] {
-  return readdirSync(blogDir)
+  return readdirSync(blogDir, { recursive: true, encoding: 'utf8' })
     .filter((f) => f.endsWith('.md'))
     .map((file) => {
       const frontmatter = readFileSync(join(blogDir, file), 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
