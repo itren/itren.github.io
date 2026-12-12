@@ -1,0 +1,44 @@
+---
+import { ADSENSE } from '../../config/site';
+
+interface Props {
+  slotId: string;
+  placement: 'sidebar' | 'post-bottom';
+}
+
+const { slotId, placement } = Astro.props;
+const visible = ADSENSE.enabled && Boolean(ADSENSE.client) && Boolean(slotId);
+---
+
+{
+  visible && (
+    <div class={`ad-unit ad-unit--${placement}`} aria-label="Advertisement">
+      <ins
+        class="adsbygoogle ad-unit__slot"
+        data-ad-client={ADSENSE.client}
+        data-ad-slot={slotId}
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      />
+    </div>
+  )
+}
+
+<style>
+  .ad-unit {
+    width: 100%;
+    overflow: hidden;
+  }
+  .ad-unit--post-bottom {
+    margin: var(--space-8) auto 0;
+    max-width: var(--measure-article, 720px);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--color-border-muted);
+  }
+  .ad-unit--sidebar {
+    margin-top: var(--space-2);
+  }
+  .ad-unit__slot {
+    display: block;
+  }
+</style>

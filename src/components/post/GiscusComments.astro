@@ -1,0 +1,31 @@
+---
+import { GISCUS } from '../../config/site';
+import { UI } from '../../config/ui';
+
+const visible = GISCUS.enabled && Boolean(GISCUS.repo) && Boolean(GISCUS.repoId) && Boolean(GISCUS.categoryId);
+---
+
+{
+  visible && (
+    <section class="giscus-wrap" aria-label={UI.post.comments}>
+      <div
+        id="giscus-container"
+        data-repo={GISCUS.repo}
+        data-repo-id={GISCUS.repoId}
+        data-category={GISCUS.category}
+        data-category-id={GISCUS.categoryId}
+        data-mapping={GISCUS.mapping}
+        data-lang={GISCUS.lang}
+      />
+    </section>
+  )
+}
+
+<style>
+  .giscus-wrap {
+    margin: var(--space-10) auto 0;
+    max-width: var(--measure-article, 720px);
+    padding-top: var(--space-8);
+    border-top: 1px solid var(--color-border-muted);
+  }
+</style>
