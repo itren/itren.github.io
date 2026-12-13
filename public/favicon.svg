@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b72e7" />
+      <stop offset="100%" stop-color="#004799" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5" />
+  <!-- Geometric "IT." monogram -->
+  <rect x="14" y="19" width="6.5" height="26" rx="2.6" fill="#ffffff" />
+  <rect x="26" y="19" width="21" height="6.5" rx="2.6" fill="#ffffff" />
+  <rect x="33.25" y="23" width="6.5" height="22" rx="2.6" fill="#ffffff" />
+  <circle cx="46.5" cy="41.4" r="3.6" fill="#7dd3fc" />
+</svg>
