@@ -14,16 +14,41 @@ interface PostMeta {
   tags: string[];
 }
 
-/** Reads `category` and the single-line `tags` array from each post's frontmatter. */
+function parseCategory(frontmatter: string): string | undefined {
+  const raw = frontmatter.match(/^category:\s*(.+)$/m)?.[1]?.trim();
+  if (!raw) return undefined;
+  return raw.replace(/^['"]|['"]$/g, '').trim() || undefined;
+}
+
+function parseTags(frontmatter: string): string[] {
+  const inline = frontmatter.match(/^tags:\s*\[([^\]]*)\]/m)?.[1];
+  if (inline !== undefined) {
+    return inline
+      .split(',')
+      .map((s) => s.trim().replace(/^['"]|['"]$/g, '').trim())
+      .filter(Boolean);
+  }
+  const block = frontmatter.match(/^tags:\s*\r?\n((?:[ \t]*-[ \t]+.+\r?\n?)+)/m)?.[1];
+  if (block) {
+    return block
+      .split(/\r?\n/)
+      .map((line) => line.replace(/^[ \t]*-[ \t]+/, '').trim().replace(/^['"]|['"]$/g, '').trim())
+      .filter(Boolean);
+  }
+  return [];
+}
+
+/** Reads `category` and `tags` (inline or YAML list) from each post's frontmatter. */
 function readPosts(): PostMeta[] {
   return readdirSync(blogDir, { recursive: true, encoding: 'utf8' })
-    .filter((f) => f.endsWith('.md'))
+    .filter((f) => f.endsWith('.md') && !f.split(/[\\/]/).includes('.obsidian'))
     .map((file) => {
       const frontmatter = readFileSync(join(blogDir, file), 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
-      const category = frontmatter.match(/^category:\s*['"]([^'"]*)['"]/m)?.[1];
-      const tagList = frontmatter.match(/^tags:\s*\[(.*)\]/m)?.[1] ?? '';
-      const tags = [...tagList.matchAll(/['"]([^'"]*)['"]/g)].map((m) => m[1]);
-      return { file, category, tags };
+      return {
+        file,
+        category: parseCategory(frontmatter),
+        tags: parseTags(frontmatter),
+      };
     });
 }
 
