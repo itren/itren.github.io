@@ -21,7 +21,7 @@ Canal Admin 的使用需要依赖 MySQL、Canal 、Zookeeper 这三个服务，�
 
 为了更加方便的了解 Canal Admin 的作用，下面根据理解画了一下整体的架构图，根据架构图可以帮助我们理解整个系统运行的逻辑，出现问题也更加方便排查。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786508860209.jpg)
+![](./media/15786508860209.jpg)
 
 ## 部署 Canal Admin
 
@@ -66,7 +66,7 @@ canal:
 
 进入到首页点击集群的菜单栏，然后选择新建集群。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786509043984.jpg)
+![](./media/15786509043984.jpg)
 
 在里面输入集群的名称以及 Zookeeper 即可，这里的集群目前还没有任务节点，后续通过配置 Canal Server 的自动注册功能，便可以查看该集群下面拥有的节点。
 
@@ -108,21 +108,21 @@ canal.admin.register.cluster = xxx_cluster
 
 通过上面的操作之后所有的 Canal Server 便可以在 Canal Admin 上面看到，接着可以通过 UI 界面配置 Canal Server。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786510267775.jpg)
+![](./media/15786510267775.jpg)
 
 从上面的截图可以看到两个节点都归属于同一个集群，如果我们点击单个节点编辑配置，Admin 会提示我们集群模式下不允许修改单个节点的配置，需要在集群下面修改配置。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786510367353.jpg)
+![](./media/15786510367353.jpg)
 
 下面通过集群管理页面修改 Canal Server 的配置，主要是添加 Canal Server 需要对接的 MQ。一开始进入的时候是空白的，我们可以选择载入模板，然后根据模板修改自己关注的配置。为了对接 MQ，需要在配置中指定"canal.serverMode"，我这里配置的是“RocketMQ”，另外一个配置就是 MQ 的连接信息“canal.mq.servers”。
 
 指定消息队列为 RocketMQ。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786510463073.jpg)
+![](./media/15786510463073.jpg)
 
 配置 RocketMQ 的连接信息。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786510581747.jpg)
+![](./media/15786510581747.jpg)
 
 ## 创建 Canal Instance
 
@@ -130,11 +130,11 @@ Canal Admin 提供了 Canal Instance 的管理功能，我们可以通过 UI 界
 
 点击“新建 Instance”按钮创建 Instance。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786510677512.jpg)
+![](./media/15786510677512.jpg)
 
 修改"canal.instance.mysql.slaveId"和"canal.instance.master.address"。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786510768090.jpg)
+![](./media/15786510768090.jpg)
 
 查看 Instance 日志，判断 Instance 是否配置正确。
 
@@ -175,7 +175,7 @@ show binlog events in 'mysql-bin.000007';
 ```
 我这里查找到的结果是 106667。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786510995237.jpg)
+![](./media/15786510995237.jpg)
 
 执行数据库插入语句。
 
@@ -184,12 +184,12 @@ INSERT INTO `test`.`tb_user`(`username`, `password`, `age`, `nickname`) VALUES (
 ```
 再次查看 binlog 最后的位置。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786511093998.jpg)
+![](./media/15786511093998.jpg)
 
 可以看到位置没有发生变化，我的消费端也没有收到数据添加的消息，最后将该次事物提交，然后查看下最后的位置。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786511178983.jpg)
+![](./media/15786511178983.jpg)
 
 可以看到 binlog 的位置发生了变化，证明只有事物提交之后才能 binlog 才会写入，我的消费端也接收到了数据库变化的消息。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2020/media/15786511271747.jpg)
+![](./media/15786511271747.jpg)

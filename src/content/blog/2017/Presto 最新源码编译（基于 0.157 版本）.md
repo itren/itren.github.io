@@ -93,11 +93,11 @@ mvn clean install -DskipTests
 找到 presto 的主函数
 目录结构如下：
 
-![](/images/posts/presto-0-157-source-compile/15778854788139.jpg)
+![](./media/15778854788139.jpg)
 
 设置要运行的 main 方法
 
-![](/images/posts/presto-0-157-source-compile/15778855025192.jpg)
+![](./media/15778855025192.jpg)
 
 设置“VM Options”，这个官网也有说明，我就复制一下，因为 presto 运行需要一些配置信息，所以这里要设置一下。
 
@@ -105,10 +105,10 @@ mvn clean install -DskipTests
 -ea -XX:+UseG1GC -XX:G1HeapRegionSize=32M -XX:+UseGCOverheadLimit -XX:+ExplicitGCInvokesConcurrent -Xmx2G -Dconfig=etc/config.properties -Dlog.levels-file=etc/log.properties
 ```
 
-![](/images/posts/presto-0-157-source-compile/15778855232958.jpg)
+![](./media/15778855232958.jpg)
 
 设置完之后点击运行就可以了，如果有什么异常读者可以根据 eclipse 的日志来分析原因，博主将这些设置好了之后可以正常运行。
 
-![](/images/posts/presto-0-157-source-compile/15778855416967.jpg)
+![](./media/15778855416967.jpg)
 
 可以看到控制台的日志中“SERVER STARTED”的字样，这说明 presto 已经正常启动了，和我们通过部署的方式运行 presto 所打印出来的日志相同。

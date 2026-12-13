@@ -34,7 +34,7 @@ https://github.com/MTDATA/presto/commits/mt-0.60
 https://item.jd.com/11906548.html
 ```
 
-![](/images/posts/presto-introduction/15778849105271.jpg)
+![](./media/15778849105271.jpg)
 
 京东 Presto 的 GitHub：
 

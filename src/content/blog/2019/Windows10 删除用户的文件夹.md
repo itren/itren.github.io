@@ -14,7 +14,7 @@ tags: ['windows']
 
 操作步骤如下：右键计算机-属性-高级系统设置-用户配置文件： 
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2019/media/15781161780209.jpg)
+![](./media/15781161780209.jpg)
 
 * * *
 

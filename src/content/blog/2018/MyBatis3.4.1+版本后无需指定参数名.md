@@ -178,4 +178,4 @@ Allow referencing parameters by their declared names when compiled with Java 8 -
 
 如果使用 Intellij IDEA 可以在开发的过程中指定 Java Compiler 的参数。
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2018/media/15781169800563.jpg)
+![](./media/15781169800563.jpg)

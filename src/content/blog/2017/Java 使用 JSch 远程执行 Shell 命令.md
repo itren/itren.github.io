@@ -106,4 +106,4 @@ tags: ['shell']
 
 ## 结果
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2017/media/15781144297624.jpg)
+![](./media/15781144297624.jpg)

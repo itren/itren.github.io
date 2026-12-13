@@ -108,7 +108,7 @@ connection-user=postgres
 connection-password=root
 ```
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2017/media/15778870299660.jpg)
+![](./media/15778870299660.jpg)
 
 ## 五、启动Presto
 
@@ -128,7 +128,7 @@ launcher start
 
 查看 Presto 的进程
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2017/media/15778870741925.jpg)
+![](./media/15778870741925.jpg)
 
 ## 六、下载并运行 presto-cli-0.157-executable.jar
 
@@ -154,7 +154,7 @@ chmod +x presto-cli-0.157-executable.jar
 presto> show catalogs;
 ```
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2017/media/15778871132070.jpg)
+![](./media/15778871132070.jpg)
 
 
 查询 catalog 下的 schema（例如 MySQL 下面的数据库）
@@ -163,7 +163,7 @@ presto> show catalogs;
 presto> show schemas in mysql;
 ```
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2017/media/15778871821427.jpg)
+![](./media/15778871821427.jpg)
 
 跨数据源查询
 
@@ -171,4 +171,4 @@ presto> show schemas in mysql;
 presto> select * from mysql.presto.tb_item as t1,hive.default.htb_item_desc as t2 where t1.id = t2.item_id;
 ```
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2017/media/15778872011858.jpg)
+![](./media/15778872011858.jpg)

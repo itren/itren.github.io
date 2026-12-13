@@ -23,13 +23,13 @@ https://www.paypal.com/webapps/xoonboarding?token=EC-5DJ07194BP675992X&ba_token=
 
 注册页面（带后门）：
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2019/media/15765122429543.jpg)
+![](./media/15765122429543.jpg)
 
 可以跟正常的注册页面对比下，发现有很大的出入。
 
 注册页面（正常）:
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2019/media/15765123231384.jpg)
+![](./media/15765123231384.jpg)
 
 ## 绑定大陆的国际信用卡
 
@@ -37,6 +37,6 @@ https://www.paypal.com/webapps/xoonboarding?token=EC-5DJ07194BP675992X&ba_token=
 
 阿里云国际和 PSN 付款都是没有问题的：
 
-![](https://itgrocery-site.oss-cn-shanghai.aliyuncs.com/2019/media/15765132851195.jpg)
+![](./media/15765132851195.jpg)
 
 如果你被风控了但是没有想到可以去消费的地方，可以考虑去一些 Donate 站点进行捐款，如果你没有找到的话可以考虑给我[捐款](https://www.paypal.me/itren)😺。
