@@ -1,24 +1,18 @@
 ## 概要
 
-本站点基于 GitHub Pages 以及 Hexo 搭建而成，因为 GitHub Pages 在国内访问速度并不理想，而且由于百度的爬虫被 GitHub 屏蔽掉了，所以 GitHub Pages 的体验在国内并不好，但站在全球的角度来看还是很稳定的。为了解决这些问题，本站点采用双线部署，Coding Pages 的服务主要提供给百度爬虫使用，非大陆的请求直接访问 GitHub Pages 国外的服务器，大陆用户借助阿里云的全站加速做 CDN，有效的解决了上述这些问题。
+本站点现基于 [Astro](https://astro.build/) 与 [Chapter](https://github.com/AndyWang505/astro-theme-chapter) 主题构建，并托管在**阿里云边缘安全加速（ESA）Pages** 上，兼顾全球边缘节点加速与搜索引擎抓取体验：
 
-![](/images/about/15776070564639.jpg)
+* **全站构建**：使用 Astro 生成纯静态页面，配合 Swup 无刷新切换与本地索引搜索。
+* **边缘统计与评论**：基于 ESA 边缘函数与 EdgeKV 实现轻量级 PV/UV 访问统计，评论系统使用基于 GitHub Discussions 的 Giscus。
+* **静态资源**：文章图片托管于阿里云 OSS，配合 ESA 边缘缓存分发。
 
 ## 工作
 
-湖北籍魔都 Java 程序员，做过 Android，涉猎过大数据，专注于 Java 生态圈的各项技术。目前就职于“XXX 酒店”中间件团队，主要负责服务治理，链路压测相关的研发工作。
+目前定居武汉，主要从事 Java 后端研发工作；近来正逐步拓展前端与全栈技术栈，向全栈开发方向转型，在这里持续记录技术实践与折腾笔记。
 
-## 兴趣
+## 搞机
 
-### PS4
-
-* 最喜爱的游戏：极品飞车：复仇、神秘海域、煮糊了2
-* 已通关的游戏：GTA5、神秘海域1、艾希
-* 正在肝的游戏：怪物猎人、战地1
-
-### 搞机
-
-* 电脑：Macbook Pro 2016 15 Inch
+* 电脑：MacBook Air M1
 * 显示器：DELL U2515H
 * 路由器：ASUS AC86U
 * 常用VPS：搬瓦工洛杉矶 GIA
