@@ -32,6 +32,26 @@ const linkClass = 'underline hover:text-fg';
       {' · '}
       {UI.footer.siteUv} <span data-site-uv class="tabular-nums"></span>
     </span>
+    {
+      FOOTER.beian && (
+        <>
+          {' · '}
+          <a href={FOOTER.beian.icpUrl} target="_blank" rel="noopener noreferrer" class={linkClass}>
+            {FOOTER.beian.icp}
+          </a>
+          {' · '}
+          <a
+            href={FOOTER.beian.gonganUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class={`${linkClass} inline-flex items-center gap-1 align-bottom`}
+          >
+            <img src={FOOTER.beian.gonganIcon} alt="" width="14" height="14" class="inline-block h-3.5 w-3.5" />
+            <span>{FOOTER.beian.gonganNum}</span>
+          </a>
+        </>
+      )
+    }
   </span>
   {
     FOOTER.license && (

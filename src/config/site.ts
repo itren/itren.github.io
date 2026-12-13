@@ -47,11 +47,26 @@ export const FOOTER: {
   license: { name: string; url: string } | null;
   /** Show "Built with Astro & Chapter". */
   showCredit: boolean;
+  /** ICP and public security filing info. */
+  beian?: {
+    icp: string;
+    icpUrl: string;
+    gonganNum: string;
+    gonganUrl: string;
+    gonganIcon: string;
+  };
 } = {
   owner: SITE_CONFIG.author,
   startYear: 2017,
   license: { name: 'CC BY-NC-SA 4.0', url: 'https://creativecommons.org/licenses/by-nc-sa/4.0/' },
   showCredit: true,
+  beian: {
+    icp: '鄂ICP备17022212号-1',
+    icpUrl: 'https://beian.miit.gov.cn/',
+    gonganNum: '鄂公网安备42098102000038号',
+    gonganUrl: 'https://beian.mps.gov.cn/#/query/webSearch?code=42098102000038',
+    gonganIcon: '/images/beian.png',
+  },
 };
 
 /**
