@@ -2,7 +2,8 @@
 import { GISCUS } from '../../config/site';
 import { UI } from '../../config/ui';
 
-const visible = GISCUS.enabled && Boolean(GISCUS.repo) && Boolean(GISCUS.repoId) && Boolean(GISCUS.categoryId);
+const visible =
+  import.meta.env.PROD && GISCUS.enabled && Boolean(GISCUS.repo) && Boolean(GISCUS.repoId) && Boolean(GISCUS.categoryId);
 ---
 
 {
