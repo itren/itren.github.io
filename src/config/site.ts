@@ -70,6 +70,11 @@ export const FOOTER: {
 };
 
 /**
+ * Google Search Console site verification token. Leave empty ('') to omit.
+ */
+export const GOOGLE_SITE_VERIFICATION = 'gPAd8WR7xJQLWpd6cd2iiFSwhIArS4lvjaV9oi-QahM';
+
+/**
  * Google AdSense configuration.
  */
 export const ADSENSE = {
