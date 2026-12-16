@@ -25,17 +25,26 @@ const visible = import.meta.env.PROD && ADSENSE.enabled && Boolean(ADSENSE.clien
 }
 
 <style>
+  /* Keep width measurable for AdSense push(), while collapsing height until an ad actually fills */
   .ad-unit {
     width: 100%;
+    height: 0;
     overflow: hidden;
   }
   .ad-unit--post-bottom {
-    margin: var(--space-8) auto 0;
+    margin: 0 auto;
     max-width: var(--content-measure);
+  }
+  .ad-unit:has(ins.adsbygoogle[data-ad-status='filled']) {
+    height: auto;
+    overflow: visible;
+  }
+  .ad-unit--post-bottom:has(ins.adsbygoogle[data-ad-status='filled']) {
+    margin-top: var(--space-8);
     padding-top: var(--space-6);
     border-top: 1px solid var(--color-border-muted);
   }
-  .ad-unit--sidebar {
+  .ad-unit--sidebar:has(ins.adsbygoogle[data-ad-status='filled']) {
     margin-top: var(--space-2);
   }
   .ad-unit__slot {
