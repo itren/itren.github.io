@@ -3,7 +3,7 @@
 // by unicode-range, so a page only downloads the glyph ranges it uses.
 import '@fontsource-variable/noto-sans-sc';
 import '@fontsource-variable/jetbrains-mono';
-import { DEFAULT_BLOG_IMAGE, SITE_TITLE, AUTHOR, ADSENSE, GOOGLE_SITE_VERIFICATION } from '../config/site';
+import { DEFAULT_BLOG_IMAGE, SITE_TITLE, AUTHOR, ADSENSE, GOOGLE_SITE_VERIFICATION, GOOGLE_ANALYTICS } from '../config/site';
 import { LOCALE } from '../config/ui';
 
 export interface ArticleMeta {
@@ -121,6 +121,28 @@ const jsonLd = article && {
 <meta name="twitter:image" content={imageURL} />
 
 {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
+
+{
+  import.meta.env.PROD && GOOGLE_ANALYTICS.enabled && Boolean(GOOGLE_ANALYTICS.measurementId) && (
+    <>
+      <script
+        is:inline
+        async
+        src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ANALYTICS.measurementId}`}
+      />
+      <script is:inline define:vars={{ measurementId: GOOGLE_ANALYTICS.measurementId }}>
+        window.dataLayer = window.dataLayer || [];
+        window.gtag =
+          window.gtag ||
+          function () {
+            window.dataLayer.push(arguments);
+          };
+        window.gtag('js', new Date());
+        window.gtag('config', measurementId);
+      </script>
+    </>
+  )
+}
 
 {
   import.meta.env.PROD && ADSENSE.enabled && (

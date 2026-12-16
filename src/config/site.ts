@@ -75,6 +75,14 @@ export const FOOTER: {
 export const GOOGLE_SITE_VERIFICATION = 'gPAd8WR7xJQLWpd6cd2iiFSwhIArS4lvjaV9oi-QahM';
 
 /**
+ * Google Analytics 4 configuration.
+ */
+export const GOOGLE_ANALYTICS = {
+  enabled: true,
+  measurementId: 'G-7YDLVNZND8',
+} as const;
+
+/**
  * Google AdSense configuration.
  */
 export const ADSENSE = {
