@@ -1,6 +1,6 @@
-// 站点配置：IT杂货铺
+// 站点配置：IT 杂货铺
 export const SITE_CONFIG = {
-  title: 'IT杂货铺',
+  title: 'IT 杂货铺',
   description: '程序员👨‍💻杂记 · 技术、人、生活',
   author: 'itren(香农)',
   url: 'https://www.itgrocery.cn',
@@ -141,6 +141,7 @@ export const ALLOWED_TAGS = {
     'docker',
     'maven',
     'apollo',
+    'astro',
     'hexo',
     'markdown',
     'caddy',

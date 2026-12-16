@@ -1,4 +1,4 @@
-# IT杂货铺
+# IT 杂货铺
 
 个人技术博客 [www.itgrocery.cn](https://www.itgrocery.cn) 的源代码仓库，基于 [Astro](https://astro.build/) 与 [astro-theme-chapter](https://github.com/AndyWang505/astro-theme-chapter) 主题构建，部署在**阿里云边缘安全加速（ESA）Pages**。
 
@@ -11,7 +11,7 @@
   - **评论系统**：基于 GitHub Discussions 的 [Giscus](https://giscus.app/zh-CN)（自动同步明暗主题与 Swup 切页）
   - **访问统计**：基于阿里云 ESA 边缘函数与 `EdgeKV` 的轻量级 PV / UV 统计（`/api/views`）
   - **广告支持**：Google AdSense（本地开发模式自动隐藏，线上未填充时自动折叠）
-  - **多端写作**：兼容 Obsidian Vault 本地维护与 [Pages CMS](https://pagescms.org/) 在线后台
+  - **写作工作流**：使用 Orca 机器人辅助生成初稿，Visual Studio Code 本地管理与精修
 
 ## 目录结构
 
@@ -22,7 +22,7 @@
 │   └── index.js            # 阿里云 ESA 边缘函数（/api/views PV/UV 统计）
 ├── public/                 # 静态资源（favicon、avatar、ads.txt、beian.png）
 ├── scripts/
-│   └── export-busuanzi.mjs # 不蒜子历史访问量导出脚本
+│   └── esa-kv.mjs          # 阿里云 ESA EdgeKV（blog_views）日常备份与运维脚本
 └── src/
     ├── config/
     │   ├── site.ts         # 站点信息、分类/标签白名单、系列、AdSense、Giscus、备案配置
@@ -79,12 +79,11 @@ isDraft: false # 可选，设为 true 时仅在 npm run dev 下可见
 - **分类与标签白名单**：`category` 需在 [src/config/site.ts](src/config/site.ts) 的 `ARCHIVE_THEMES` 中，`tags`（1～3 个）需在 `ALLOWED_TAGS` 中；新增标签前请先登记到 `site.ts`。
 - **图片存放**：放在同年份目录下的 `media/` 文件夹，使用相对路径 `![](./media/xxx.jpg)` 引用，构建时自动转换为 WebP。
 
-### 2. 使用 Obsidian 维护
+### 2. 日常写作流程
 
-直接将 `src/content/blog/` 作为独立 Vault 打开即可（`.obsidian/` 已加入 `.gitignore`）。建议在 Obsidian 的 **设置 → 文件与链接** 中配置：
-- 关闭「使用 Wiki 链接」
-- 内部链接类型选择「基于当前笔记的相对路径」
-- 附件默认存放路径选择「当前文件所在文件夹下的子文件夹」，文件夹名填 `media`
+1. 借助 Orca 机器人梳理提纲并生成文章初稿与规范的 Frontmatter；
+2. 在 Visual Studio Code 中管理整个仓库，进行内容精修、补充截图并本地运行 `npm run dev` 预览、`npm test` 校验；
+3. 确认无误后提交并推送至 `astro` 分支触发自动构建上线。
 
 ## 部署（阿里云 ESA Pages）
 
@@ -93,6 +92,24 @@ isDraft: false # 可选，设为 true 时仅在 npm run dev 下可见
 1. 在 ESA 控制台 **边缘计算 → 函数和 Pages** 关联本仓库 `astro` 分支（Node.js 版本选择 `22+`）。
 2. 在 **边缘计算 → 边缘 KV** 中创建名为 `blog_views` 的命名空间以启用 PV/UV 访问量统计。
 3. 绑定自定义域名 `www.itgrocery.cn`，并在站点规则中配置根域名 `itgrocery.cn` 301 重定向至 `https://www.itgrocery.cn$uri`。
+
+### EdgeKV 访问量数据运维
+
+仓库内置零依赖脚本 [scripts/esa-kv.mjs](scripts/esa-kv.mjs)，可通过阿里云 ESA OpenAPI 管理 `blog_views` 数据（需先设置 `ALIBABA_CLOUD_ACCESS_KEY_ID` 与 `ALIBABA_CLOUD_ACCESS_KEY_SECRET`）：
+
+```bash
+# 查看所有 Key（支持 --prefix 过滤）
+node scripts/esa-kv.mjs list --prefix page:post_
+
+# 读写或删除单个/多个 Key
+node scripts/esa-kv.mjs get site:pv
+node scripts/esa-kv.mjs set page:home 100
+node scripts/esa-kv.mjs delete key1 key2
+
+# 全量导出备份 / 批量恢复（import 默认仅预览，加 --apply 才会写入）
+node scripts/esa-kv.mjs export /tmp/blog-views-backup.json
+node scripts/esa-kv.mjs import /tmp/blog-views-backup.json --apply
+```
 
 ## 同步上游主题更新
 
